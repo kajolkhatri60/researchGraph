@@ -28,3 +28,6 @@ models/
 .DS_Store
 Thumbs.db
 .idea/
+
+# uv lock artifacts (keep pyproject.toml, ignore generated lock if preferred)
+# uv.lock is intentionally committed; add here only if you want to exclude it

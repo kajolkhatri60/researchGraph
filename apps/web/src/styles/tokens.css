@@ -1,0 +1,64 @@
+/* ResearchGraph design tokens
+ * Requirements: 2.1, 2.2, 2.6, 2.7
+ * Accent: #1F4FD8 (light) / #5B86F0 (dark) — the ONLY accent colors.
+ */
+
+/* ─── Light mode (default) ──────────────────────────────────────────────── */
+:root {
+  /* Surfaces */
+  --bg:          #FAFAF9;
+  --surface:     #FFFFFF;
+  --surface-2:   #F4F4F2;
+  --border:      #E4E4E0;
+
+  /* Text */
+  --text:        #1C1917;
+  --text-muted:  #6B6B66;
+
+  /* Accent — cobalt; the only accent */
+  --accent:      #1F4FD8;
+
+  /* Status (muted; same in both themes) */
+  --status-success: #1E7F5C;
+  --status-warning: #B7791F;
+  --status-danger:  #B42318;
+
+  /* Shape */
+  --radius-control: 6px;
+  --radius-card:    10px;
+  --radius-panel:   14px;
+
+  /* Spacing — 4 px grid unit */
+  --space-unit: 4px;
+
+  /* Motion — ease-out easing */
+  --duration-fast:   120ms;
+  --duration-normal: 180ms;
+  --easing:          ease-out;
+}
+
+/* ─── Dark mode override ─────────────────────────────────────────────────── */
+[data-theme="dark"] {
+  /* Surfaces */
+  --bg:          #0E0F11;
+  --surface:     #151719;
+  --surface-2:   #1B1E21;
+  --border:      #25282C;
+
+  /* Text */
+  --text:        #E8EAEC;
+  --text-muted:  #9A9FA5;
+
+  /* Accent — dark-mode cobalt; the only accent */
+  --accent:      #5B86F0;
+
+  /* Status tokens intentionally unchanged from light mode */
+}
+
+/* ─── Reduced-motion override ────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast:   0.01ms !important;
+    --duration-normal: 0.01ms !important;
+  }
+}

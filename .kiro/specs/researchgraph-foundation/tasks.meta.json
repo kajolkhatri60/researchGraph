@@ -1,0 +1,721 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Monorepo scaffold and environment setup": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538427
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195544868
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796196024957
+      }
+    ],
+    "2.1 Create `apps/web/src/styles/tokens.css` with all CSS custom properties for `:root` (light mode: `--bg: #FAFAF9`, `--surface: #FFFFFF`, `--surface-2: #F4F4F2`, `--border: #E4E4E0`, `--text: #1C1917`, `--text-muted: #6B6B66`, `--accent: #1F4FD8`, `--status-success: #1E7F5C`, `--status-warning: #B7791F`, `--status-danger: #B42318`) and `[data-theme=\"dark\"]` override block (`--bg: #0E0F11`, `--surface: #151719`, `--surface-2: #1B1E21`, `--border: #25282C`, `--text: #E8EAEC`, `--text-muted: #9A9FA5`, `--accent: #5B86F0`)": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538495
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796196029527
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796196680655
+      }
+    ],
+    "2.2 Create `apps/web/tailwind.config.ts` extending Tailwind with all design token colors (`bg-bg`, `bg-surface`, `bg-surface-2`, `border-border`, `text-text`, `text-text-muted`, `text-accent`, `bg-status-success`, `bg-status-warning`, `bg-status-danger`) and border-radius utilities (`rounded-control`, `rounded-card`, `rounded-panel`)": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538515
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796196692966
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796197051019
+      }
+    ],
+    "2.3 Configure `@fontsource/inter` and `@fontsource/jetbrains-mono` in `apps/web/src/styles/globals.css`; apply Inter as `font-family` for `body` at sizes 12/13/14/16/20/28, weights 400/500/600 only; apply JetBrains Mono for `code`, `kbd`, `.mono` class and all metric/ID displays; set `font-variant-numeric: tabular-nums` on the mono class": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538533
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796196697930
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796197054587
+      }
+    ],
+    "3.1 Initialise shadcn/ui (`npx shadcn-ui@latest init`) and configure it to use CSS variable tokens; install and theme the nine required components: Button, Input, Tabs, Dialog, Tooltip, DropdownMenu, Badge, Skeleton, Command": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538560
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796197063683
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796197396595
+      }
+    ],
+    "3.2 Create `apps/web/src/lib/utils.ts` exporting the `cn()` Tailwind class-merging utility (clsx + tailwind-merge)": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538581
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796197410716
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796197468406
+      }
+    ],
+    "4.1 Create `apps/api/db.py` with the SQLite engine (`DATABASE_URL` from env, default `sqlite:///researchgraph.db`), `SessionLocal` factory, `get_session` dependency, and a connection event listener that runs `PRAGMA foreign_keys = ON`; all functions must have full type hints; use `uv run` to execute any Python tooling": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538599
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796196032892
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796196685639
+      }
+    ],
+    "4.2 Create all 12 SQLModel table definitions in `apps/api/models/`: `workspace.py` (Workspace), `node.py` (Node), `edge.py` (Edge), `group.py` (Group), `tag.py` (Tag + NodeTag), `note.py` (Note), `agent.py` (Agent), `agent_event.py` (AgentEvent), `claim.py` (Claim), `run.py` (Run), `fix.py` (Fix)": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538615
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796196036194
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796196689352
+      }
+    ],
+    "4.3 Configure Alembic at `apps/api/migrations/`; create initial migration `001_initial_schema.py` that creates all 12 tables in dependency order (no FK violations); run via `uv run alembic upgrade head`": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538632
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796196702118
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796197059937
+      }
+    ],
+    "4.4 Create `apps/api/main.py` with the FastAPI app instance, `on_startup` hook that runs `alembic upgrade head` then `seed_demo_workspace`, and CORS middleware; include all routers (health, workspaces, ws, llm); all functions have full type hints; file is ruff-clean": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538655
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796197067230
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796197403270
+      }
+    ],
+    "5.1 Create `apps/api/routers/health.py` with `GET /health` returning `{\"status\": \"ok\"}` (HTTP 200); full type hints; ruff-clean": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538672
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796197414906
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796197472050
+      }
+    ],
+    "5.2 Write pytest integration test for `GET /health` (`apps/api/tests/test_health.py`)": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538689
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796197476262
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796198028012
+      }
+    ],
+    "6.1 Create `apps/api/services/workspace_service.py` implementing all six service functions with full type hints: `create_workspace`, `list_workspaces`, `get_workspace`, `get_or_create_demo_workspace`, `update_workspace`, `delete_workspace`": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538705
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796197479982
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796198032097
+      }
+    ],
+    "6.2 Create `apps/api/routers/workspaces.py` with all six workspace routes; register `GET /api/workspaces/demo` BEFORE `GET /api/workspaces/{id}` to prevent route shadowing; use Pydantic schemas `WorkspaceCreate`, `WorkspaceUpdate`, `WorkspaceRead`; full type hints; ruff-clean": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538723
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796198039801
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796198370315
+      }
+    ],
+    "6.3 Write pytest unit tests for workspace service (`apps/api/tests/test_workspace_service.py`)": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538739
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796198386125
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796198573389
+      }
+    ],
+    "7.1 Create `apps/api/services/seed_service.py` with `seed_demo_workspace(session)` that creates a workspace with `DEMO_WORKSPACE_ID = \"00000000-0000-4000-8000-000000000001\"` and name `\"Paper reproduction: demo\"` if no workspaces exist; function is a no-op when any workspace already exists; full type hints; ruff-clean": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538756
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796197484384
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796198035963
+      }
+    ],
+    "8.1 Create `apps/api/llm/gateway.py` with `ProviderConfig` dataclass; configure four providers (Groq, Gemini, OpenRouter, Ollama) reading credentials from env; implement `complete(messages, max_tokens, temperature)` with the failover loop (3 attempts per provider, rate-limit short-circuit, exponential backoff 1 s / 2 s), structured logging (no keys, no prompt content), and `NoProviderAvailableError`; implement `probe_provider` with 5 s timeout and `get_provider_status`; full type hints; ruff-clean": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538773
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796198044175
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796198378168
+      }
+    ],
+    "8.2 Create `apps/api/routers/llm.py` with `GET /api/llm/status` that calls `get_provider_status` concurrently and returns the JSON provider list; full type hints; ruff-clean": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538790
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796198394287
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796198580432
+      }
+    ],
+    "9. Checkpoint — Ensure API tests pass and ruff is clean": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538809
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796198588711
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796198773663
+      }
+    ],
+    "10.1 Create `apps/web/src/store/workspace-store.ts` implementing `WorkspaceState` with the full interface from the design: `workspaceList`, `activeWorkspace`, `isLoading`, `error`, and all actions (`loadWorkspaceList`, `loadDemoWorkspace`, `setActiveWorkspace`, `createWorkspace`, `updateWorkspace`, `deleteWorkspace`)": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538836
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796198780716
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796199275397
+      }
+    ],
+    "10.2 Create `apps/web/src/store/ui-store.ts` implementing `UIState` with `theme`, `inspectorOpen`, `inspectorWidth` (default 360), `inspectorActiveTab`, `activeView`, `commandPaletteOpen`, `wsStatus`, and all actions": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538855
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796198788377
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796199285826
+      }
+    ],
+    "11.1 Create `apps/web/src/lib/api-client.ts` implementing the `ApiClient` interface with namespaced methods for `workspaces` (list, get, getDemo, create, update, delete) and `health` (get, llmStatus); all methods throw a typed `ApiError` on non-2xx responses; base URL is `/api`; strict TypeScript, no `any`": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538873
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796198797163
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796199294613
+      }
+    ],
+    "11.2 Create `apps/web/src/lib/ws-client.ts` implementing `WorkspaceWebSocket` with `connect(workspaceId)`, `disconnect()`, and `onMessage(handler)` (returns unsubscribe); on `onopen` set `wsStatus = 'connected'`; on `onclose` set `wsStatus = 'disconnected'`; dispatch `test_event` messages to the UI; strict TypeScript, no `any`": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538889
+      },
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796198804368
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796199302289
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796199386494
+      }
+    ],
+    "12.1 Create `apps/web/src/components/EmptyState.tsx` with `{ message: string }` props; renders centered placeholder text; no emojis; sentence-case copy": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538906
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796199394046
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796199560980
+      }
+    ],
+    "12.2 Create `apps/web/src/features/workspaces/WorkspaceSelector.tsx` and `WorkspaceCreateDialog.tsx`; selector shows active workspace name and a dropdown to switch or create workspaces; dialog is a shadcn Dialog with a name input; no emojis; sentence-case copy throughout": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538923
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796199403359
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796199569949
+      }
+    ],
+    "12.3 Create `apps/web/src/components/LeftRail.tsx` (56px fixed width) with icon-only NavIcon buttons using lucide-react icons at 16px / 1.5 stroke, aria-labels: \"Workspaces\", \"Graph\", \"Agents\", \"Memory\"; place `ThemeToggle` at the bottom; no emojis; shadows are not applied to the rail itself": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538940
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796199578898
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796199871915
+      }
+    ],
+    "12.4 Create `apps/web/src/components/ThemeToggle.tsx` that cycles light → dark → system on each click; reads/writes `uiStore.theme`; updates `data-theme` on `<html>` and persists to `localStorage`; tracks `prefers-color-scheme` media query to auto-update when System is selected; uses a lucide-react icon (16px, 1.5 stroke); no emojis": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538957
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796199588580
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796199882284
+      }
+    ],
+    "12.5 Create `apps/web/src/components/ViewSwitcher.tsx` as a segmented control with Graph, Topic, List buttons; exactly one has `aria-pressed=\"true\"` at all times; calls `uiStore.setActiveView` on click; uses sentence-case labels; no emojis; uses cobalt accent for the active state highlight": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538981
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796199596062
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796199887191
+      }
+    ],
+    "12.6 Create `apps/web/src/components/TopBar.tsx` rendering the active workspace name (from `workspaceStore`), `ViewSwitcher`, and a search trigger button that calls `uiStore.openCommandPalette`; all copy is sentence-case; no emojis; search trigger uses a lucide-react icon (16px, 1.5 stroke)": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195538998
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796199896404
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796200093382
+      }
+    ],
+    "12.7 Create `apps/web/src/components/ResizeHandle.tsx` using pointer events (pointerdown → pointermove → pointerup) to compute a new inspector width clamped to [200, 600] px; calls `onResize` prop on each move event; no visual shadow on the handle itself": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195539014
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796199902904
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796200102119
+      }
+    ],
+    "12.8 Create `apps/web/src/features/inspector/InspectorPanel.tsx` with the `ResizeHandle` on its left edge and four shadcn `Tabs` (Details, Agents, Runs, Memory); each tab renders an `EmptyState` placeholder; collapsed state renders at `width: 0` with `overflow: hidden`; tab labels are sentence-case; no emojis; transitions use `var(--duration-normal)` ease-out and respect reduced-motion": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195539031
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796200111384
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796200372013
+      }
+    ],
+    "12.9 Create `apps/web/src/features/search/CommandPalette.tsx` using cmdk `Command` inside a shadcn `Dialog` overlay; include the five built-in commands with sentence-case labels; singleton enforced by `commandPaletteOpen` flag; close on Escape with focus restoration; filter on input (cmdk handles this natively); no emojis; uses a lucide-react search icon (16px, 1.5 stroke); apply a shadow to the popover/dialog in accordance with the design system (shadows for popovers and menus only)": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195539048
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796200120347
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796200378914
+      }
+    ],
+    "12.10 Create `apps/web/src/components/AppShell.tsx` composing all shell components; register global `keydown` listener for Cmd/Ctrl+K; instantiate `WorkspaceWebSocket` in a `useEffect` on `activeWorkspace` change; wire store hydration on mount; display WebSocket status in the inspector or a status bar; show a persistent \"No LLM provider available\" indicator (sentence-case, no emoji) when `wsStatus` indicates all providers are down; no console errors under normal operation; full keyboard navigation with visible focus rings; WCAG AA contrast": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195539067
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796200386726
+      },
+      {
+        "executionId": "b9aa5b48-e3ca-4b49-bf60-2139ebc27578",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796200745055
+      }
+    ],
+    "12.11 Create `apps/web/src/App.tsx` rendering `AppShell`; call `workspaceStore.loadDemoWorkspace` or `loadWorkspaceList` on mount based on `localStorage`; show full-page error state with retry if the initial workspace load fails; sentence-case copy; no emojis": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195539092
+      },
+      {
+        "executionId": "b9aa5b48-e3ca-4b49-bf60-2139ebc27578",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796200785483
+      },
+      {
+        "executionId": "b9aa5b48-e3ca-4b49-bf60-2139ebc27578",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796200970093
+      }
+    ],
+    "13.1 Wire the WebSocket channel on the backend: create `apps/api/routers/ws.py` with the `connection_registry` dict, `add_connection`, `remove_connection`, and `broadcast` helpers; the WebSocket endpoint sends the `connected` message immediately and the `test_event` message after 1 second; full type hints; ruff-clean": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195539110
+      },
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796200393314
+      },
+      {
+        "executionId": "b9aa5b48-e3ca-4b49-bf60-2139ebc27578",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796200776075
+      },
+      {
+        "executionId": "b9aa5b48-e3ca-4b49-bf60-2139ebc27578",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796200960742
+      }
+    ],
+    "13.2 Write pytest integration test for the WebSocket endpoint (`apps/api/tests/test_ws.py`)": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195539129
+      },
+      {
+        "executionId": "b9aa5b48-e3ca-4b49-bf60-2139ebc27578",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796200978547
+      },
+      {
+        "executionId": "b9aa5b48-e3ca-4b49-bf60-2139ebc27578",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796201048905
+      }
+    ],
+    "14. Final checkpoint — Ensure all tests pass": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796195539147
+      },
+      {
+        "executionId": "b9aa5b48-e3ca-4b49-bf60-2139ebc27578",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796201058073
+      },
+      {
+        "executionId": "b9aa5b48-e3ca-4b49-bf60-2139ebc27578",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796201318176
+      }
+    ],
+    "2. Design system — tokens, fonts, and Tailwind": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796197054634
+      }
+    ],
+    "4. Backend skeleton — database and migrations": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796197403296
+      }
+    ],
+    "3. Design system — shadcn/ui component setup": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796197468433
+      }
+    ],
+    "5. Backend skeleton — health endpoint": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796198028044
+      }
+    ],
+    "7. Demo workspace seeding": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796198035987
+      }
+    ],
+    "6. Workspace CRUD API": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796198573422
+      }
+    ],
+    "8. LLM gateway": [
+      {
+        "executionId": "a7ca9c87-b8d8-489e-961c-2e51cee18bc5",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796198580456
+      }
+    ],
+    "10. Zustand stores": [
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796199285854
+      }
+    ],
+    "11. API client and WebSocket client": [
+      {
+        "executionId": "fac06136-c596-4af9-82c1-f214466eca00",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796199386536
+      }
+    ],
+    "12. App shell components": [
+      {
+        "executionId": "b9aa5b48-e3ca-4b49-bf60-2139ebc27578",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796200970120
+      }
+    ],
+    "13. WebSocket integration": [
+      {
+        "executionId": "b9aa5b48-e3ca-4b49-bf60-2139ebc27578",
+        "chatSessionId": "sess_730792bf-ab3c-4751-a577-7ac15815bf33",
+        "timestamp": 1796201048931
+      }
+    ]
+  }
+}

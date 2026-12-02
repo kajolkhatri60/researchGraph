@@ -1,0 +1,8 @@
+{
+  "name": "researchgraph",
+  "private": true,
+  "scripts": {
+    "dev:web": "npm --prefix apps/web run dev",
+    "dev:api": "uv run --directory apps/api uvicorn main:app --reload --port 8000"
+  }
+}
